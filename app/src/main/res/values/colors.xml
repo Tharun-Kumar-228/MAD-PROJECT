@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_color">#020A12</color>      <!-- Deep Slate Navy -->
+    <color name="surface_color">#0F1E2E</color>         <!-- Elevated Slate -->
+    <color name="surface_variant">#1E2C3D</color>       <!-- Higher Elevation -->
+    
+    <color name="primary_fintech">#2196F3</color>       <!-- Clean Blue action / neutral -->
+    <color name="secondary_emerald">#2ECC71</color>     <!-- Credit Gain -->
+    <color name="coral_debt">#E74C3C</color>            <!-- Muted coral red for debts -->
+    
+    <color name="text_bright">#F7F9FC</color>           <!-- Soft white -> silver -->
+    <color name="text_muted">#A2B2C2</color>            <!-- Slate text -->
+    <color name="error_red">#E74C3C</color>
+</resources>
